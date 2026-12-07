@@ -1,0 +1,29 @@
+[
+    {
+        "subject": "Computer Science",
+        "difficulty": 3,
+        "deadline": "2026-12-07",
+        "hours": 3.0
+    },
+    {
+        "subject": "maths",
+        "difficulty": 4,
+        "deadline": "2026-12-07",
+        "hours": 3.0,
+        "completed": true
+    },
+    {
+        "subject": "english",
+        "difficulty": 1,
+        "deadline": "2026-12-07",
+        "hours": 0.5,
+        "completed": true
+    },
+    {
+        "subject": "digital marketing",
+        "difficulty": 3,
+        "deadline": "2026-12-10",
+        "hours": 3.0,
+        "completed": false
+    }
+]
